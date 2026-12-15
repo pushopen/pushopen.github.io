@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "apps": {
+    "com.google.android.youtube": {
+      "name": "유튜브 쇼츠",
+      "ids": [
+        "reel_watch_player",
+        "reel_recycler"
+      ]
+    },
+    "com.instagram.android": {
+      "name": "인스타 릴스",
+      "ids": [
+        "clips_viewer_view_pager",
+        "clips_viewer_fragment",
+        "clips_video_container"
+      ]
+    },
+    "com.zhiliaoapp.musically": {
+      "name": "틱톡",
+      "ids": [],
+      "whole_app": true
+    },
+    "com.ss.android.ugc.trill": {
+      "name": "틱톡",
+      "ids": [],
+      "whole_app": true
+    }
+  },
+  "browsers": {
+    "com.android.chrome": {
+      "url_ids": [
+        "url_bar"
+      ]
+    },
+    "com.sec.android.app.sbrowser": {
+      "url_ids": [
+        "location_bar_edit_text"
+      ]
+    },
+    "com.kakao.talk": {
+      "url_ids": [
+        "url",
+        "address_text"
+      ]
+    }
+  },
+  "web_patterns": [
+    "youtube.com/shorts",
+    "instagram.com/reel",
+    "tiktok.com"
+  ]
+}
